@@ -1,12 +1,69 @@
 @import url("https://fonts.google.com/specimen/Inter");
 
 :root {
-  --color-green: hsl(75, 94%, 57%);
-  --color-white: hsl(0, 0%, 100%);
+    --color-green: hsl(75, 94%, 57%);
+    --color-white: hsl(0, 0%, 100%);
 
-  --color-grey-700: hsl(0, 0%, 20%);
-  --color-grey-800: hsl(0, 0%, 12%);
-  --color-grey-900: hsl(0, 0%, 8%);
+    --color-grey-700: hsl(0, 0%, 20%);
+    --color-grey-800: hsl(0, 0%, 12%);
+    --color-grey-900: hsl(0, 0%, 8%);
 
-  --font-family: "Inter", sans-serif;
+    --font-family: "Inter", sans-serif;
+}
+
+body {
+    background-color: var(--color-grey-900);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: var(--color-white);
+    font-family: var(--font-family);
+    font-size: 14px;
+    text-align: center;
+}
+
+.card-container {
+    background-color: var(--color-grey-800);
+    border-radius: 10px;
+    padding: 20px 30px 30px;
+    margin: 0 15px;
+    width: 100%;
+    max-width: 320px;
+}
+
+.img-user {
+    border-radius: 50%;
+    width: 100px;
+    aspect-ratio: 1;
+    margin: 10px 0;
+}
+
+h1 {
+    margin-bottom: 8px;
+}
+
+.description {
+    color: var(--color-green);
+}
+
+.skill {
+    margin: 25px 0;
+}
+
+.list {
+    display: grid;
+    gap: 15px;
+}
+
+.list li {
+    background-color: var(--color-grey-700);
+    border-radius: 5px;
+    padding: 14px 0;
+}
+
+.list li:hover {
+    background-color: var(--color-green);
+    color: var(--color-grey-900);
+    cursor: pointer;
 }
